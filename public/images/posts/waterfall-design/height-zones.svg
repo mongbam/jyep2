@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" role="img" font-family="sans-serif">
+  <title>수위 대비 폭포 높이 구성</title>
+  <desc>바닥에서 25cm 높이 어항의 단면. 수위 12cm 아래는 받침 돌과 펌프, 수면 1cm 아래에 마지막 턱, 14에서 20cm는 편석 계단 두 단, 20cm에 출수구, 25cm에 뚜껑이 있다.</desc>
+  <rect width="400" height="440" fill="#ffffff"/>
+  <rect x="40" y="290" width="200" height="88" fill="#85B7EB" opacity="0.3"/>
+  <rect x="40" y="378" width="200" height="22" fill="#854F0B" opacity="0.8"/>
+  <polygon points="120,378 128,300 150,262 170,226 190,190 214,176 236,178 236,378" fill="#5F5E5A"/>
+  <rect x="196" y="320" width="34" height="58" rx="3" fill="#B4B2A9"/>
+  <rect x="160" y="222" width="46" height="5" fill="#D3D1C7"/>
+  <rect x="138" y="256" width="46" height="5" fill="#D3D1C7"/>
+  <rect x="114" y="295" width="44" height="5" fill="#D3D1C7"/>
+  <path d="M162 224 Q156 238 150 254 M140 258 Q134 274 128 293" fill="none" stroke="#378ADD" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="216" cy="178" r="4" fill="#378ADD"/>
+  <rect x="40" y="50" width="200" height="350" fill="none" stroke="#5F5E5A" stroke-width="1"/>
+  <line x1="34" y1="50" x2="246" y2="50" stroke="#5F5E5A" stroke-width="3"/>
+  <line x1="40" y1="290" x2="240" y2="290" stroke="#378ADD" stroke-width="1" stroke-dasharray="4 3"/>
+  <g fill="#5F5E5A" font-size="11" text-anchor="end">
+    <text x="34" y="54">25</text><text x="34" y="182">20</text><text x="34" y="262">14</text><text x="34" y="294">12</text><text x="34" y="404">0</text>
+  </g>
+  <g stroke="#888780" stroke-width="0.6" stroke-dasharray="3 3" fill="none">
+    <line x1="246" y1="50" x2="254" y2="58"/><line x1="220" y1="176" x2="254" y2="150"/>
+    <line x1="206" y1="224" x2="254" y2="214"/><line x1="158" y1="297" x2="254" y2="284"/>
+    <line x1="230" y1="340" x2="254" y2="340"/>
+  </g>
+  <g fill="#2C2C2A" font-size="12">
+    <text x="258" y="62">뚜껑 · 5cm 여유</text>
+    <text x="258" y="146" font-weight="600">출수구 20cm</text>
+    <text x="258" y="164" fill="#5F5E5A">살짝 앞쪽을 향하게</text>
+    <text x="258" y="210" font-weight="600">편석 턱 2단</text>
+    <text x="258" y="228" fill="#5F5E5A">한 번에 3cm 이하로</text>
+    <text x="258" y="280" font-weight="600">마지막 턱</text>
+    <text x="258" y="298" fill="#5F5E5A">수면 1cm 아래</text>
+    <text x="258" y="336" font-weight="600">펌프와 받침 돌</text>
+    <text x="258" y="354" fill="#5F5E5A">무거운 돌은 물속에</text>
+    <text x="44" y="424" fill="#5F5E5A" font-size="11">파란 점선: 수위 12cm · 왼쪽 숫자: 바닥에서 높이(cm)</text>
+  </g>
+</svg>
